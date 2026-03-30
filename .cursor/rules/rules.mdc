@@ -1,0 +1,12 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+
+# Your rule content
+
+- Before each change and execution, read the README file carefully to maintain perspective.
+- After each change and execution, update the README file and your plan to keep track of progress
+- take a deep breath, plan carefully, and execute step by step—one task at a time. The less code, the better
+- You can use markdown but dont have to

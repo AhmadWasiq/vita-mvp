@@ -1,0 +1,79 @@
+[
+  {
+    "id": "msg_1742195569418",
+    "chatId": "session_m8cq8m98_qfgeu0",
+    "content": "I received your message about \"Hi\". How can I help you further?",
+    "sender": "ai",
+    "createdAt": "2025-03-17T07:12:49.418Z"
+  },
+  {
+    "id": "msg_1742195576528",
+    "chatId": "session_m8cq8m98_qfgeu0",
+    "content": "I received your message about \"I want an appointment \". Based on what you've shared, I think it would be a good idea to schedule an appointment with a doctor. Would you like to set up an appointment for tomorrow?",
+    "sender": "ai",
+    "createdAt": "2025-03-17T07:12:56.528Z"
+  },
+  {
+    "id": "msg_1742195616592",
+    "chatId": "session_m8cq8m98_qfgeu0",
+    "content": "I received your message about \"With a dentist\". How can I help you further?",
+    "sender": "ai",
+    "createdAt": "2025-03-17T07:13:36.592Z"
+  },
+  {
+    "id": "msg_1742195628628",
+    "chatId": "session_m8cq8m98_qfgeu0",
+    "content": "I received your message about \"An appointment with a dentist\". Based on what you've shared, I think it would be a good idea to schedule an appointment with a doctor. Would you like to set up an appointment for tomorrow?",
+    "sender": "ai",
+    "createdAt": "2025-03-17T07:13:48.628Z"
+  },
+  {
+    "id": "msg_1742195795738",
+    "chatId": "session_m8cq8m98_qfgeu0",
+    "content": "I received your message about \"I have headache \". How can I help you further?",
+    "sender": "ai",
+    "createdAt": "2025-03-17T07:16:35.738Z"
+  },
+  {
+    "id": "msg_1742195799069",
+    "chatId": "session_m8cq8m98_qfgeu0",
+    "content": "I received your message about \"Yy\". How can I help you further?",
+    "sender": "ai",
+    "createdAt": "2025-03-17T07:16:39.069Z"
+  },
+  {
+    "id": "msg_1742196150241",
+    "chatId": "session_m8cqfphv_5g9o5u",
+    "content": "I received your message about \"I have headache I want an appointment \". Based on what you've shared, I think it would be a good idea to schedule an appointment with a doctor. Would you like to set up an appointment for tomorrow?",
+    "sender": "ai",
+    "createdAt": "2025-03-17T07:22:30.241Z"
+  },
+  {
+    "id": "msg_1742196168308",
+    "chatId": "session_m8cqfphv_5g9o5u",
+    "content": "I received your message about \"Hi\". How can I help you further?",
+    "sender": "ai",
+    "createdAt": "2025-03-17T07:22:48.308Z"
+  },
+  {
+    "id": "msg_1742196173711",
+    "chatId": "session_m8cqfphv_5g9o5u",
+    "content": "I received your message about \"I want an appointment \". Based on what you've shared, I think it would be a good idea to schedule an appointment with a doctor. Would you like to set up an appointment for tomorrow?",
+    "sender": "ai",
+    "createdAt": "2025-03-17T07:22:53.711Z"
+  },
+  {
+    "id": "msg_1742196201737",
+    "chatId": "session_m8cqfphv_5g9o5u",
+    "content": "I received your message about \"I want an appointment \". Based on what you've shared, I think it would be a good idea to schedule an appointment with a doctor. Would you like to set up an appointment for tomorrow?",
+    "sender": "ai",
+    "createdAt": "2025-03-17T07:23:21.737Z"
+  },
+  {
+    "id": "msg_1742196217254",
+    "chatId": "session_m8cqfphv_5g9o5u",
+    "content": "I received your message about \"Another one\". How can I help you further?",
+    "sender": "ai",
+    "createdAt": "2025-03-17T07:23:37.254Z"
+  }
+]

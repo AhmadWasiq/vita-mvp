@@ -1,0 +1,28 @@
+[
+  {
+    "id": "apt_1742195587833",
+    "title": "Appointment with General Practitioner",
+    "date": "2025-03-18T09:00:00.000Z",
+    "specialistType": "General Practitioner",
+    "symptoms": "Health concerns from conversation",
+    "description": "Appointment scheduled from AI chat",
+    "status": "scheduled",
+    "patientId": "1",
+    "patientName": "Dr. Smith",
+    "createdAt": "2025-03-17T07:13:07.833Z",
+    "updatedAt": "2025-03-17T07:13:07.833Z"
+  },
+  {
+    "id": "apt_1742196202904",
+    "title": "Appointment with General Practitioner",
+    "date": "2025-03-18T09:00:00.000Z",
+    "specialistType": "General Practitioner",
+    "symptoms": "Health concerns from conversation",
+    "description": "Appointment scheduled from AI chat",
+    "status": "scheduled",
+    "patientId": "1",
+    "patientName": "Dr. Smith",
+    "createdAt": "2025-03-17T07:23:22.904Z",
+    "updatedAt": "2025-03-17T07:23:22.904Z"
+  }
+]
